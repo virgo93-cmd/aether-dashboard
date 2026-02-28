@@ -1,0 +1,2210 @@
+[00:00:00.632] Server  LOG     ✓ Ready in 418ms
+[00:00:00.650] Browser LOG     restart sse, about to listen
+[00:00:00.650] Browser LOG     listen https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info=
+[00:00:00.650] Browser LOG     open {"isTrusted":true}
+[00:00:01.405] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:01.720] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:01.892] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:01.892] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:01.892] Browser DEBUG   [initMessageListener]  --- receive contentScriptInitDone ---
+[00:00:01.892] Browser DEBUG   [postMessageToContentScript] {"args":[],"callFrom":"inPage","funcName":"getExtensionInfo","messageId":"Bz5AVZSRseO50mBowmkeE","moduleName":"multichainWallet","type":"contentscriptFunctionCall"}
+[00:00:01.892] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"Bz5AVZSRseO50mBowmkeE","returnValue":{"autoSignEnabled":false,"extensionId":"8d8392df-3654-41bc-a752-b11cb199e65a","version":"1.9.1","walletLocked":true},"target":"inPage","type":"functionCallResult"}
+[00:01:01.705] Server  LOG     ✓ Compiled in 34ms
+[00:01:08.310] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:01:08.434] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:08.637] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:01:08.637] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:01:08.637] Browser DEBUG   [initMessageListener]  --- receive contentScriptInitDone ---
+[00:01:08.637] Browser DEBUG   [postMessageToContentScript] {"args":[],"callFrom":"inPage","funcName":"getExtensionInfo","messageId":"3QhfA-p-CmnaY4A5dNGDW","moduleName":"multichainWallet","type":"contentscriptFunctionCall"}
+[00:01:08.637] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"3QhfA-p-CmnaY4A5dNGDW","returnValue":{"autoSignEnabled":false,"extensionId":"8d8392df-3654-41bc-a752-b11cb199e65a","version":"1.9.1","walletLocked":true},"target":"inPage","type":"functionCallResult"}
+[00:01:18.133] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:18.277] Browser DEBUG   [initMessageListener]  --- receive contentScriptInitDone ---
+[00:01:18.277] Browser DEBUG   [postMessageToContentScript] {"args":[],"callFrom":"inPage","funcName":"getExtensionInfo","messageId":"oZg5zc6FlzqcvFfhw617t","moduleName":"multichainWallet","type":"contentscriptFunctionCall"}
+[00:01:18.277] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"oZg5zc6FlzqcvFfhw617t","returnValue":{"autoSignEnabled":false,"extensionId":"8d8392df-3654-41bc-a752-b11cb199e65a","version":"1.9.1","walletLocked":true},"target":"inPage","type":"functionCallResult"}
+[00:02:06.558] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:02:06.562] Server  LOG     ✓ Compiled in 191ms
+[00:02:06.713] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:07.258] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:02:07.258] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:02:07.258] Browser DEBUG   [initMessageListener]  --- receive contentScriptInitDone ---
+[00:02:07.258] Browser DEBUG   [postMessageToContentScript] {"args":[],"callFrom":"inPage","funcName":"getExtensionInfo","messageId":"66H1Tqn3VitKLzbmLLmBT","moduleName":"multichainWallet","type":"contentscriptFunctionCall"}
+[00:02:07.258] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"66H1Tqn3VitKLzbmLLmBT","returnValue":{"autoSignEnabled":false,"extensionId":"8d8392df-3654-41bc-a752-b11cb199e65a","version":"1.9.1","walletLocked":true},"target":"inPage","type":"functionCallResult"}
+[00:02:09.821] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:02:09.821] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:02:10.956] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:02:10.956] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:03:09.760] Server  LOG     ✓ Compiled in 23ms
+[00:04:42.319] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.321] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.323] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.325] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.327] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.330] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.331] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.333] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.335] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.337] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.338] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.340] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.342] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.344] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.346] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.348] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.350] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.351] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.353] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.355] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.356] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.358] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.360] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.362] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.365] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.366] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.368] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.370] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.371] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.373] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.375] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.376] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.378] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.380] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.381] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.383] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.385] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.387] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.389] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.391] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.393] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.395] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.397] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.398] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.400] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.402] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.404] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.406] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.408] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.409] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.411] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.413] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.415] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.416] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.418] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.420] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.422] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.423] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.425] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.427] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.430] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.431] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.433] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.434] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.436] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.438] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.439] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.441] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.442] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.444] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.446] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.447] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.449] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.451] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.453] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.455] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.456] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.458] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.460] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.461] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.463] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.465] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.467] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.468] Server  ERROR   ⨯ ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:42.469] Server  LOG     ✓ Compiled in 45ms
+[00:04:43.027] Browser ERROR   ./components/Sidebar.tsx:5:1
+Module not found: Can't resolve 'lucide-center'
+  3 | import Link from "next/link";
+  4 | import { usePathname } from "next/navigation";
+> 5 | import { LayoutDashboard, Wallet, LineChart, Settings, Zap } from "lucide-center";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | // Di sini kuncinya: href diubah dari "#" menjadi "/explorer"
+  8 | const menuItems = [
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:05:15.020] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:16.028] Browser DEBUG   [initMessageListener]  --- receive contentScriptInitDone ---
+[00:05:16.028] Browser DEBUG   [postMessageToContentScript] {"args":[],"callFrom":"inPage","funcName":"getExtensionInfo","messageId":"5fsBJiCrI06GAl-uKsw3G","moduleName":"multichainWallet","type":"contentscriptFunctionCall"}
+[00:05:16.028] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"5fsBJiCrI06GAl-uKsw3G","returnValue":{"autoSignEnabled":false,"extensionId":"8d8392df-3654-41bc-a752-b11cb199e65a","version":"1.9.1","walletLocked":true},"target":"inPage","type":"functionCallResult"}
+[00:05:20.064] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:20.294] Browser DEBUG   [initMessageListener]  --- receive contentScriptInitDone ---
+[00:05:20.294] Browser DEBUG   [postMessageToContentScript] {"args":[],"callFrom":"inPage","funcName":"getExtensionInfo","messageId":"r5YANEHA8UnTSBwTalntd","moduleName":"multichainWallet","type":"contentscriptFunctionCall"}
+[00:05:20.294] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"r5YANEHA8UnTSBwTalntd","returnValue":{"autoSignEnabled":false,"extensionId":"8d8392df-3654-41bc-a752-b11cb199e65a","version":"1.9.1","walletLocked":true},"target":"inPage","type":"functionCallResult"}
+[00:06:02.406] Server  LOG     ✓ Compiled in 26ms
+[00:06:31.243] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:32.601] Browser DEBUG   [initMessageListener]  --- receive contentScriptInitDone ---
+[00:06:32.601] Browser DEBUG   [postMessageToContentScript] {"args":[],"callFrom":"inPage","funcName":"getExtensionInfo","messageId":"G9wDmdpOHdw-gdNFFVt34","moduleName":"multichainWallet","type":"contentscriptFunctionCall"}
+[00:06:32.601] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"G9wDmdpOHdw-gdNFFVt34","returnValue":{"autoSignEnabled":false,"extensionId":"8d8392df-3654-41bc-a752-b11cb199e65a","version":"1.9.1","walletLocked":true},"target":"inPage","type":"functionCallResult"}
+[00:06:34.819] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:06:34.819] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:07:48.774] Server  LOG     ✓ Compiled in 26ms
+[00:08:07.451] Server  LOG     ✓ Compiled in 30ms
+[00:08:58.398] Server  LOG     ✓ Compiled in 27ms
+[00:09:14.450] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:09:14.450] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:10:13.183] Server  LOG     ✓ Compiled in 32ms
+[00:11:06.786] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:06.801] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:06.820] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:06.841] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:06.855] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:06.875] Server  LOG     ✓ Compiled in 68ms
+[00:11:06.897] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:06.940] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:07.428] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:11:09.020] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:09.020] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:09.020] Browser DEBUG   [initMessageListener]  --- receive contentScriptInitDone ---
+[00:11:09.020] Browser DEBUG   [postMessageToContentScript] {"args":[],"callFrom":"inPage","funcName":"getExtensionInfo","messageId":"Lg4IVLwy5ebMcncg-0eoz","moduleName":"multichainWallet","type":"contentscriptFunctionCall"}
+[00:11:09.020] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"Lg4IVLwy5ebMcncg-0eoz","returnValue":{"autoSignEnabled":false,"extensionId":"8d8392df-3654-41bc-a752-b11cb199e65a","version":"1.9.1","walletLocked":true},"target":"inPage","type":"functionCallResult"}
+[00:11:11.276] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:11.393] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:11:11.604] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:11.604] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:11.604] Browser DEBUG   [initMessageListener]  --- receive contentScriptInitDone ---
+[00:11:11.604] Browser DEBUG   [postMessageToContentScript] {"args":[],"callFrom":"inPage","funcName":"getExtensionInfo","messageId":"ng7q49sauZYs4GbgNwGpq","moduleName":"multichainWallet","type":"contentscriptFunctionCall"}
+[00:11:11.604] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"ng7q49sauZYs4GbgNwGpq","returnValue":{"autoSignEnabled":false,"extensionId":"8d8392df-3654-41bc-a752-b11cb199e65a","version":"1.9.1","walletLocked":true},"target":"inPage","type":"functionCallResult"}
+[00:12:03.261] Server  LOG     ✓ Compiled in 22ms
+[00:12:25.152] Server  LOG     ✓ Compiled in 45ms
+[00:12:25.269] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:12:25.740] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:12:26.999] Browser DEBUG   [initMessageListener]  --- receive contentScriptInitDone ---
+[00:12:26.999] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:12:26.999] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:12:26.999] Browser DEBUG   [postMessageToContentScript] {"args":[],"callFrom":"inPage","funcName":"getExtensionInfo","messageId":"BOUluKMatv9JjBmC-6Vf8","moduleName":"multichainWallet","type":"contentscriptFunctionCall"}
+[00:12:26.999] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"BOUluKMatv9JjBmC-6Vf8","returnValue":{"autoSignEnabled":false,"extensionId":"8d8392df-3654-41bc-a752-b11cb199e65a","version":"1.9.1","walletLocked":true},"target":"inPage","type":"functionCallResult"}
+[00:13:35.545] Server  LOG     ✓ Compiled in 96ms
+[00:13:36.016] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:13:36.016] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:13:38.389] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:13:38.862] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:39.037] Browser DEBUG   [initMessageListener]  --- receive contentScriptInitDone ---
+[00:13:39.037] Browser DEBUG   [postMessageToContentScript] {"args":[],"callFrom":"inPage","funcName":"getExtensionInfo","messageId":"ED9cMVDxzhKKcexKHFD9Q","moduleName":"multichainWallet","type":"contentscriptFunctionCall"}
+[00:13:39.037] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:13:39.037] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:13:39.037] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"ED9cMVDxzhKKcexKHFD9Q","returnValue":{"autoSignEnabled":false,"extensionId":"8d8392df-3654-41bc-a752-b11cb199e65a","version":"1.9.1","walletLocked":true},"target":"inPage","type":"functionCallResult"}
+[00:13:53.364] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:13:53.364] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:14:20.422] Server  LOG     ✓ Compiled in 28ms
+[00:14:24.025] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:14:24.498] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:24.681] Browser DEBUG   [initMessageListener]  --- receive contentScriptInitDone ---
+[00:14:24.681] Browser DEBUG   [postMessageToContentScript] {"args":[],"callFrom":"inPage","funcName":"getExtensionInfo","messageId":"6eX4ue48uruXSEIVToYNk","moduleName":"multichainWallet","type":"contentscriptFunctionCall"}
+[00:14:24.681] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:14:24.681] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:14:24.681] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"6eX4ue48uruXSEIVToYNk","returnValue":{"autoSignEnabled":false,"extensionId":"8d8392df-3654-41bc-a752-b11cb199e65a","version":"1.9.1","walletLocked":true},"target":"inPage","type":"functionCallResult"}
+[00:15:20.281] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:15:20.292] Server  LOG     ✓ Compiled in 57ms
+[00:15:20.745] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:15:22.023] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:15:22.023] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:15:22.023] Browser DEBUG   [initMessageListener]  --- receive contentScriptInitDone ---
+[00:15:22.023] Browser DEBUG   [postMessageToContentScript] {"args":[],"callFrom":"inPage","funcName":"getExtensionInfo","messageId":"uzoDjGuoV_MYa0lMBDGUQ","moduleName":"multichainWallet","type":"contentscriptFunctionCall"}
+[00:15:22.023] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"uzoDjGuoV_MYa0lMBDGUQ","returnValue":{"autoSignEnabled":false,"extensionId":"8d8392df-3654-41bc-a752-b11cb199e65a","version":"1.9.1","walletLocked":true},"target":"inPage","type":"functionCallResult"}
+[00:16:12.682] Server  LOG     ✓ Compiled in 28ms
+[00:16:45.921] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:16:45.921] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:17:11.943] Server  LOG     ✓ Compiled in 28ms
+[00:17:30.737] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:17:30.755] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:17:30.759] Server  LOG     ✓ Compiled in 148ms
+[00:17:30.799] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:17:31.181] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:32.017] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:17:32.017] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:17:32.017] Browser DEBUG   [initMessageListener]  --- receive contentScriptInitDone ---
+[00:17:32.017] Browser DEBUG   [postMessageToContentScript] {"args":[],"callFrom":"inPage","funcName":"getExtensionInfo","messageId":"P6kLRy4dCA9qGD0F4Jd_T","moduleName":"multichainWallet","type":"contentscriptFunctionCall"}
+[00:17:32.017] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"P6kLRy4dCA9qGD0F4Jd_T","returnValue":{"autoSignEnabled":false,"extensionId":"8d8392df-3654-41bc-a752-b11cb199e65a","version":"1.9.1","walletLocked":true},"target":"inPage","type":"functionCallResult"}
+[00:18:31.227] Server  LOG     ✓ Compiled in 37ms
+[00:19:48.912] Server  LOG     ✓ Compiled in 29ms
+[00:22:32.020] Browser LOG     restart sse, about to listen
+[00:22:32.020] Browser LOG     listen https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info=
+[00:22:32.020] Browser LOG     open {"isTrusted":true}
+[00:24:41.390] Server  LOG     ✓ Compiled in 36ms
+[00:25:18.516] Server  LOG     ✓ Compiled in 157ms
+[00:25:21.056] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:25:21.056] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:25:22.573] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:25:22.573] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:26:33.236] Server  LOG     ✓ Compiled in 27ms
+[00:26:39.015] Browser LOG     error {"isTrusted":true}
+[00:27:07.451] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:27:07.481] Server  LOG     ✓ Compiled in 89ms
+[00:27:07.499] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:27:07.559] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:27:08.050] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:27:08.294] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:27:08.294] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:27:08.294] Browser DEBUG   [initMessageListener]  --- receive contentScriptInitDone ---
+[00:27:08.294] Browser DEBUG   [postMessageToContentScript] {"args":[],"callFrom":"inPage","funcName":"getExtensionInfo","messageId":"P8cojbtpsJMn2XKf6Iy4e","moduleName":"multichainWallet","type":"contentscriptFunctionCall"}
+[00:27:08.294] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"P8cojbtpsJMn2XKf6Iy4e","returnValue":{"autoSignEnabled":false,"extensionId":"8d8392df-3654-41bc-a752-b11cb199e65a","version":"1.9.1","walletLocked":true},"target":"inPage","type":"functionCallResult"}
+[00:30:10.455] Server  LOG     ✓ Compiled in 39ms
+[00:32:09.021] Browser LOG     restart sse, about to listen
+[00:32:09.021] Browser LOG     listen https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info=
+[00:32:19.024] Browser LOG     error {"isTrusted":true}
+[00:32:19.024] Browser LOG     An error occurred: {"isTrusted":true}
+[00:32:22.015] Browser LOG     restart sse, about to listen
+[00:32:22.015] Browser LOG     listen https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info=
+[00:32:32.020] Browser LOG     error {"isTrusted":true}
+[00:32:32.020] Browser LOG     An error occurred: {"isTrusted":true}
+[00:32:35.022] Browser LOG     restart sse, about to listen
+[00:32:35.022] Browser LOG     listen https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info=
+[00:32:45.016] Browser LOG     error {"isTrusted":true}
+[00:32:45.016] Browser LOG     An error occurred: {"isTrusted":true}
+[00:32:48.027] Browser LOG     restart sse, about to listen
+[00:32:48.027] Browser LOG     listen https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info=
+[00:32:48.027] Browser LOG     open {"isTrusted":true}
+[00:33:49.026] Server  LOG     ✓ Compiled in 34ms
+[00:33:52.453] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:33:52.610] Browser DEBUG   [initMessageListener]  --- receive contentScriptInitDone ---
+[00:33:52.610] Browser DEBUG   [postMessageToContentScript] {"args":[],"callFrom":"inPage","funcName":"getExtensionInfo","messageId":"jGKQ4Gj17Sqv2MTpf2aLI","moduleName":"multichainWallet","type":"contentscriptFunctionCall"}
+[00:33:52.610] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"jGKQ4Gj17Sqv2MTpf2aLI","returnValue":{"autoSignEnabled":false,"extensionId":"8d8392df-3654-41bc-a752-b11cb199e65a","version":"1.9.1","walletLocked":true},"target":"inPage","type":"functionCallResult"}
+[00:33:52.863] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:33:52.863] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:35:42.735] Server  LOG     ✓ Compiled in 71ms
+[00:35:43.246] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:35:43.768] Browser DEBUG   [initMessageListener]  --- receive contentScriptInitDone ---
+[00:35:43.768] Browser DEBUG   [postMessageToContentScript] {"args":[],"callFrom":"inPage","funcName":"getExtensionInfo","messageId":"P44Gib6UxKlXVMakHjWLj","moduleName":"multichainWallet","type":"contentscriptFunctionCall"}
+[00:35:43.768] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"P44Gib6UxKlXVMakHjWLj","returnValue":{"autoSignEnabled":false,"extensionId":"8d8392df-3654-41bc-a752-b11cb199e65a","version":"1.9.1","walletLocked":true},"target":"inPage","type":"functionCallResult"}
+[00:35:57.130] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:35:57.130] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:36:50.453] Server  LOG     ✓ Compiled in 39ms
+[00:39:39.459] Server  LOG     ✓ Compiled in 36ms
+[00:40:44.014] Browser LOG     restart sse, about to listen
+[00:40:44.014] Browser LOG     listen https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info=
+[00:40:44.014] Browser LOG     open {"isTrusted":true}
+[00:40:45.421] Server  LOG     ✓ Compiled in 42ms
+[00:41:23.144] Server  LOG     ✓ Compiled in 31ms
+[00:41:58.838] Server  LOG     ✓ Compiled in 37ms
+[00:42:00.439] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:42:00.439] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:42:01.894] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:42:03.140] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:42:03.140] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:42:05.707] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:42:05.708] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:44:44.568] Browser LOG     error {"isTrusted":true}
+[00:45:45.019] Browser LOG     restart sse, about to listen
+[00:45:45.019] Browser LOG     listen https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info=
+[00:45:55.027] Browser LOG     error {"isTrusted":true}
+[00:45:55.027] Browser LOG     An error occurred: {"isTrusted":true}
+[00:45:58.018] Browser LOG     restart sse, about to listen
+[00:45:58.018] Browser LOG     listen https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info=
+[00:46:08.024] Browser LOG     error {"isTrusted":true}
+[00:46:08.024] Browser LOG     An error occurred: {"isTrusted":true}
+[00:46:11.023] Browser LOG     restart sse, about to listen
+[00:46:11.023] Browser LOG     listen https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info=
+[00:46:21.028] Browser LOG     error {"isTrusted":true}
+[00:46:21.028] Browser LOG     An error occurred: {"isTrusted":true}
+[00:46:24.022] Browser LOG     restart sse, about to listen
+[00:46:24.022] Browser LOG     listen https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info=
+[00:46:34.025] Browser LOG     error {"isTrusted":true}
+[00:46:34.025] Browser LOG     An error occurred: {"isTrusted":true}
+[00:46:37.014] Browser LOG     restart sse, about to listen
+[00:46:37.014] Browser LOG     listen https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info=
+[00:46:47.026] Browser LOG     error {"isTrusted":true}
+[00:46:47.026] Browser LOG     An error occurred: {"isTrusted":true}
+[00:46:50.026] Browser LOG     restart sse, about to listen
+[00:46:50.026] Browser LOG     listen https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info=
+[00:47:00.026] Browser LOG     error {"isTrusted":true}
+[00:47:00.026] Browser LOG     An error occurred: {"isTrusted":true}
+[00:47:03.029] Browser LOG     restart sse, about to listen
+[00:47:03.029] Browser LOG     listen https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info=
+[00:47:13.028] Browser LOG     error {"isTrusted":true}
+[00:47:13.028] Browser LOG     An error occurred: {"isTrusted":true}
+[00:47:16.022] Browser LOG     _request called sseError {"error":{"code":0,"message":"[object Event]","url":"https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info="},"logs":[]}
+[00:47:16.023] Browser LOG     setting id 1772243854006
+[00:47:16.023] Browser DEBUG   [postMessageToContentScript] {"args":[{"error":{"code":0,"message":"[object Event]","url":"https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info="},"logs":[]}],"callFrom":"inPage","funcName":"sseError","messageId":"f6OhxKReq__eU8Z3lWwLO","moduleName":"providerAdapter","providerCallContext":{"networkType":"TON"},"type":"contentscriptFunctionCall"}
+[00:47:16.023] Browser DEBUG   [postMessageToContentScript] {"args":[{"code":0,"message":"Failed to connect TON bridge, please try it later or contact us for further support"}],"callFrom":"inPage","funcName":"reportError","messageId":"Bnsn7tub06WREN2tVnVVc","moduleName":"providerAdapter","providerCallContext":{"networkType":"TON"},"type":"contentscriptFunctionCall"}
+[00:47:16.023] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"error":"func sseError not found","messageId":"f6OhxKReq__eU8Z3lWwLO","target":"inPage","type":"functionCallResult"}
+[00:47:16.023] Browser DEBUG   [FunctionCallError] sseError [{"error":{"code":0,"message":"[object Event]","url":"https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info="},"logs":[]}] func sseError not found
+[00:47:16.023] Browser ERROR   unhandledRejection: Error: func sseError not found
+[00:47:16.023] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"Bnsn7tub06WREN2tVnVVc","target":"inPage","type":"functionCallResult"}
+[00:47:16.023] Browser LOG     _setResponse id 1772243854630 result undefined
+[00:47:16.023] Browser LOG     callback id: 1772243854630 not found
+[00:52:03.025] Browser LOG     restart sse, about to listen
+[00:52:03.025] Browser LOG     listen https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info=
+[00:52:03.025] Browser LOG     open {"isTrusted":true}
+[00:56:12.027] Browser LOG     error {"isTrusted":true}
+[00:57:04.020] Browser LOG     restart sse, about to listen
+[00:57:04.020] Browser LOG     listen https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info=
+[00:57:14.020] Browser LOG     error {"isTrusted":true}
+[00:57:14.020] Browser LOG     An error occurred: {"isTrusted":true}
+[00:57:17.016] Browser LOG     _request called sseError {"error":{"code":0,"message":"[object Event]","url":"https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info="},"logs":[]}
+[00:57:17.016] Browser LOG     setting id 1772244454831
+[00:57:17.016] Browser DEBUG   [postMessageToContentScript] {"args":[{"error":{"code":0,"message":"[object Event]","url":"https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info="},"logs":[]}],"callFrom":"inPage","funcName":"sseError","messageId":"tgWlZBZK8Ako9nXrPFvoS","moduleName":"providerAdapter","providerCallContext":{"networkType":"TON"},"type":"contentscriptFunctionCall"}
+[00:57:17.016] Browser DEBUG   [postMessageToContentScript] {"args":[{"code":0,"message":"Failed to connect TON bridge, please try it later or contact us for further support"}],"callFrom":"inPage","funcName":"reportError","messageId":"BA1MGG1rpncqA0oWhG7lC","moduleName":"providerAdapter","providerCallContext":{"networkType":"TON"},"type":"contentscriptFunctionCall"}
+[00:57:17.016] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"error":"func sseError not found","messageId":"tgWlZBZK8Ako9nXrPFvoS","target":"inPage","type":"functionCallResult"}
+[00:57:17.016] Browser DEBUG   [FunctionCallError] sseError [{"error":{"code":0,"message":"[object Event]","url":"https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info="},"logs":[]}] func sseError not found
+[00:57:17.016] Browser ERROR   unhandledRejection: Error: func sseError not found
+[00:57:17.016] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"BA1MGG1rpncqA0oWhG7lC","target":"inPage","type":"functionCallResult"}
+[00:57:17.016] Browser LOG     _setResponse id 1772244455695 result undefined
+[00:57:17.016] Browser LOG     callback id: 1772244455695 not found
+[01:02:05.023] Browser LOG     restart sse, about to listen
+[01:02:05.023] Browser LOG     listen https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info=
+[01:02:15.026] Browser LOG     error {"isTrusted":true}
+[01:02:15.026] Browser LOG     An error occurred: {"isTrusted":true}
+[01:02:18.016] Browser LOG     _request called sseError {"error":{"code":0,"message":"[object Event]","url":"https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info="},"logs":[]}
+[01:02:18.016] Browser LOG     setting id 1772244756060
+[01:02:18.016] Browser DEBUG   [postMessageToContentScript] {"args":[{"error":{"code":0,"message":"[object Event]","url":"https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info="},"logs":[]}],"callFrom":"inPage","funcName":"sseError","messageId":"sOuA1qbj1FMaWvgf7LOz2","moduleName":"providerAdapter","providerCallContext":{"networkType":"TON"},"type":"contentscriptFunctionCall"}
+[01:02:18.016] Browser DEBUG   [postMessageToContentScript] {"args":[{"code":0,"message":"Failed to connect TON bridge, please try it later or contact us for further support"}],"callFrom":"inPage","funcName":"reportError","messageId":"YHU7XRaVyCcXsCTsmoZy7","moduleName":"providerAdapter","providerCallContext":{"networkType":"TON"},"type":"contentscriptFunctionCall"}
+[01:02:18.016] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"error":"func sseError not found","messageId":"sOuA1qbj1FMaWvgf7LOz2","target":"inPage","type":"functionCallResult"}
+[01:02:18.016] Browser DEBUG   [FunctionCallError] sseError [{"error":{"code":0,"message":"[object Event]","url":"https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info="},"logs":[]}] func sseError not found
+[01:02:18.016] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"YHU7XRaVyCcXsCTsmoZy7","target":"inPage","type":"functionCallResult"}
+[01:02:18.016] Browser LOG     _setResponse id 1772244756454 result undefined
+[01:02:18.016] Browser LOG     callback id: 1772244756454 not found
+[01:02:18.016] Browser ERROR   unhandledRejection: Error: func sseError not found
+[01:07:06.024] Browser LOG     restart sse, about to listen
+[01:07:06.024] Browser LOG     listen https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info=
+[01:07:06.024] Browser LOG     open {"isTrusted":true}
+[01:11:27.015] Browser LOG     error {"isTrusted":true}
+[01:12:14.020] Browser LOG     restart sse, about to listen
+[01:12:14.020] Browser LOG     listen https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info=
+[01:12:17.023] Browser LOG     error {"isTrusted":true}
+[01:12:17.023] Browser LOG     An error occurred: {"isTrusted":true}
+[01:12:20.022] Browser LOG     _request called sseError {"error":{"code":0,"message":"[object Event]","url":"https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info="},"logs":[]}
+[01:12:20.022] Browser LOG     setting id 1772245358118
+[01:12:20.022] Browser DEBUG   [postMessageToContentScript] {"args":[{"error":{"code":0,"message":"[object Event]","url":"https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info="},"logs":[]}],"callFrom":"inPage","funcName":"sseError","messageId":"yHmgr2vkpY_cb6GJ3gaiA","moduleName":"providerAdapter","providerCallContext":{"networkType":"TON"},"type":"contentscriptFunctionCall"}
+[01:12:20.022] Browser DEBUG   [postMessageToContentScript] {"args":[{"code":0,"message":"Failed to connect TON bridge, please try it later or contact us for further support"}],"callFrom":"inPage","funcName":"reportError","messageId":"e8YhR4NXA0_dfW1Tqa17A","moduleName":"providerAdapter","providerCallContext":{"networkType":"TON"},"type":"contentscriptFunctionCall"}
+[01:12:20.022] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"error":"func sseError not found","messageId":"yHmgr2vkpY_cb6GJ3gaiA","target":"inPage","type":"functionCallResult"}
+[01:12:20.022] Browser DEBUG   [FunctionCallError] sseError [{"error":{"code":0,"message":"[object Event]","url":"https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info="},"logs":[]}] func sseError not found
+[01:12:20.022] Browser ERROR   unhandledRejection: Error: func sseError not found
+[01:12:20.022] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"e8YhR4NXA0_dfW1Tqa17A","target":"inPage","type":"functionCallResult"}
+[01:12:20.022] Browser LOG     _setResponse id 1772245357831 result undefined
+[01:12:20.022] Browser LOG     callback id: 1772245357831 not found
+[01:17:25.019] Browser LOG     restart sse, about to listen
+[01:17:25.019] Browser LOG     listen https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info=
+[01:17:25.019] Browser LOG     error {"isTrusted":true}
+[01:17:25.019] Browser LOG     An error occurred: {"isTrusted":true}
+[01:17:28.029] Browser LOG     _request called sseError {"error":{"code":0,"message":"[object Event]","url":"https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info="},"logs":[]}
+[01:17:28.029] Browser LOG     setting id 1772245666285
+[01:17:28.029] Browser DEBUG   [postMessageToContentScript] {"args":[{"error":{"code":0,"message":"[object Event]","url":"https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info="},"logs":[]}],"callFrom":"inPage","funcName":"sseError","messageId":"t_gBM_6MtO6zct4zGcC3b","moduleName":"providerAdapter","providerCallContext":{"networkType":"TON"},"type":"contentscriptFunctionCall"}
+[01:17:28.029] Browser DEBUG   [postMessageToContentScript] {"args":[{"code":0,"message":"Failed to connect TON bridge, please try it later or contact us for further support"}],"callFrom":"inPage","funcName":"reportError","messageId":"s1YBY_60Dobvt74OHvVuE","moduleName":"providerAdapter","providerCallContext":{"networkType":"TON"},"type":"contentscriptFunctionCall"}
+[01:17:28.029] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"error":"func sseError not found","messageId":"t_gBM_6MtO6zct4zGcC3b","target":"inPage","type":"functionCallResult"}
+[01:17:28.029] Browser DEBUG   [FunctionCallError] sseError [{"error":{"code":0,"message":"[object Event]","url":"https://wallet.binance.com/tonbridge/bridge/events?client_id=fe9cc15c2d3e079ae0d4368a43f71069015f457935e4c5768ac7073b6181e143&user_info="},"logs":[]}] func sseError not found
+[01:17:28.029] Browser ERROR   unhandledRejection: Error: func sseError not found
+[01:17:28.029] Browser DEBUG   [initMessageListener]  --- receive contentscript message --- {"__wallet_sent_from_content_script_msg__":true,"messageId":"s1YBY_60Dobvt74OHvVuE","target":"inPage","type":"functionCallResult"}
+[01:17:28.029] Browser LOG     _setResponse id 1772245666414 result undefined
+[01:17:28.029] Browser LOG     callback id: 1772245666414 not found

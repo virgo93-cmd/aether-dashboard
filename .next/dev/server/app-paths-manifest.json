@@ -1,0 +1,7 @@
+{
+  "/explorer/page": "app/explorer/page.js",
+  "/page": "app/page.js",
+  "/portfolio/page": "app/portfolio/page.js",
+  "/settings/page": "app/settings/page.js",
+  "/signals/page": "app/signals/page.js"
+}

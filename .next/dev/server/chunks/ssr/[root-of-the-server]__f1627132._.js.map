@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/FEBRY/Documents/envato-projects/aether-dashboard/app/page.tsx"],"sourcesContent":["import React from \"react\";\r\nimport { Button } from \"@/components/Button\";\r\n\r\nexport default function Page() {\r\n  return (\r\n    <div className=\"flex flex-col min-h-screen items-center justify-center gap-6\">\r\n      <h1 className=\"text-5xl font-extrabold text-cyber-green tracking-tighter italic\">\r\n        AETHER V4\r\n      </h1>\r\n      \r\n      <div className=\"flex gap-4\">\r\n        <Button variant=\"primary\">\r\n          CONNECT WALLET\r\n        </Button>\r\n        \r\n        <Button variant=\"outline\">\r\n          VIEW CHARTS\r\n        </Button>\r\n      </div>\r\n    </div>\r\n  );\r\n}"],"names":[],"mappings":";;;;;;;;;;;;AAGe,SAAS;IACtB,qBACE,8OAAC;QAAI,WAAU;;0BACb,8OAAC;gBAAG,WAAU;0BAAmE;;;;;;0BAIjF,8OAAC;gBAAI,WAAU;;kCACb,8OAAC;wBAAO,SAAQ;kCAAU;;;;;;kCAI1B,8OAAC;wBAAO,SAAQ;kCAAU;;;;;;;;;;;;;;;;;;AAMlC"}}]
+}

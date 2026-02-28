@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  /* Warna Utama Sesuai Blueprint */
+  --color-cyber-green: #00FFA3;
+  --color-deep-gray: #08090A;
+  --color-surface: #121417;
+  --color-border-white: rgba(255, 255, 255, 0.05);
+
+  /* Font Styling */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* SISTEM ANIMASI SKELETON (SHIMMER)
+     Menambahkan efek kilatan cahaya yang bergerak dari kiri ke kanan.
+  */
+  --animate-shimmer: shimmer 2.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+
+  @keyframes shimmer {
+    0% {
+      transform: translateX(-100%);
+    }
+    100% {
+      transform: translateX(100%);
+    }
+  }
+}
+
+:root {
+  background-color: var(--color-deep-gray);
+  color: white;
+  /* Smooth scrolling biar navigasi antar menu enak dilihat */
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar (Biar makin estetik di mata reviewer Envato) */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-deep-gray);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a1d21;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-cyber-green);
+}
